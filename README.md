@@ -7,6 +7,10 @@ Every file here is hand-written: plain HTML5, one CSS file and one vanilla JavaS
 framework, no page builder, no drag-and-drop editor and no generated export — nothing to rebuild, and
 nothing in the source that ties it to a site builder. Deploy it anywhere that serves static files.
 
+**Live site:** <https://sohail9701.github.io/lap-loan-aggregator/> — published from this folder's repo at
+<https://github.com/SOHAIL9701/lap-loan-aggregator> with GitHub Pages. Push to `main` and the live site
+updates in a minute or two.
+
 ## Pages
 
 | File | What it is |
