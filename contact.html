@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — [Your Company]</title>
+  <meta name="description" content="Call, email or send an enquiry. Office address, working hours and a callback form for loans, demat, tax filing and credit cards.">
+  <meta name="theme-color" content="#14544b">
+  <link rel="canonical" href="https://example.com/contact.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="[Your Company]">
+  <meta property="og:title" content="Contact — [Your Company]">
+  <meta property="og:description" content="Call, email or send an enquiry. Office address, working hours and a callback form for loans, demat, tax filing and credit cards.">
+  <meta property="og:url" content="https://example.com/contact.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body data-nav="contact">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span data-site="business.name">[Your Company]</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="loan.html" data-nav="loan">Loan</a>
+        <a href="credit-card.html" data-nav="card">Credit card</a>
+        <a href="tax-itr.html" data-nav="tax">Tax &amp; ITR</a>
+        <a href="demat-account.html" data-nav="demat">Demat</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+        <a class="nav-cta" href="#enquiry">Talk to us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap page-head">
+      <p class="crumbs"><a href="index.html">Home</a><span>/</span>Contact</p>
+      <span class="eyebrow">Contact</span>
+      <h1>Tell us what you need</h1>
+      <p class="lede">A phone call is usually fastest. If you would rather write, the form goes straight to an advisor — not to a queue.</p>
+    </div>
+
+    <section>
+      <div class="wrap split">
+        <div>
+          <dl class="facts" style="border-top:0">
+            <div class="fact">
+              <dt>Phone</dt>
+              <dd><a data-site-href="business.phone" href="tel:+919000000000"><span data-site="business.phone">+91 90000 00000</span></a></dd>
+            </div>
+            <div class="fact">
+              <dt>Email</dt>
+              <dd><a data-site-href="business.email" href="mailto:hello@example.com"><span data-site="business.email">hello@example.com</span></a></dd>
+            </div>
+            <div class="fact">
+              <dt>WhatsApp</dt>
+              <dd><a data-site-href="business.whatsapp" href="https://wa.me/919000000000"><span data-site="business.whatsapp">+91 90000 00000</span></a></dd>
+            </div>
+            <div class="fact">
+              <dt>Working hours</dt>
+              <dd><span data-site="business.hours">Mon–Sat, 10:00–19:00 IST</span></dd>
+            </div>
+          </dl>
+
+          <h2>Office</h2>
+          <address class="prose" style="font-style:normal" data-site-address>
+            <span>[Building / floor]</span><br>
+            <span>[Street, area]</span><br>
+            <span>[City] — [PIN]</span><br>
+            <span>[State], India</span>
+          </address>
+          <p class="small muted">Visits by appointment — call ahead so the right person is in.</p>
+
+          <h2>What happens after you write</h2>
+          <ul class="prose">
+            <li>An advisor calls or replies within one working day, and same day for enquiries before 5 PM.</li>
+            <li>You get an indicative eligibility view before anything is submitted anywhere.</li>
+            <li>If it is not a fit, we say so — including when the answer is "wait six months".</li>
+          </ul>
+
+          <h2>Grievances</h2>
+          <p class="prose">If something has gone wrong with a service, write to our grievance officer at <span data-site="business.grievanceOfficer">[Name], [Designation] — grievance@example.com</span>. We acknowledge within 48 hours and aim to resolve within 30 days.</p>
+
+          <h2>Compliance</h2>
+          <p class="small muted" data-site="business.entityLine">[Registered entity name] · [City], India</p>
+          <p class="small muted">We are a credit aggregator and advisor, not a lender, broker or bank. Loan enquiries are placed through our loan distribution partner <span data-site="partner.name">Andromeda</span>; product terms are set by the lender, broker or issuer and governed by their own agreements.</p>
+        </div>
+
+        <div class="form-sticky">
+          <form class="form-card" id="enquiry" data-lead-form action="#" method="post" data-service="Not sure yet">
+            <h2>Send an enquiry</h2>
+            <p>One form for all four services. We will route it to the right advisor.</p>
+
+            <div class="field">
+              <label for="contact-name">Full name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="contact-phone">Phone</label>
+                <input id="contact-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+              </div>
+              <div class="field">
+                <label for="contact-city">City</label>
+                <input id="contact-city" name="city" type="text" autocomplete="address-level2" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="contact-service">Service interest</label>
+              <select id="contact-service" name="service">
+                <option>Not sure yet</option>
+                <option>Loan against property</option>
+                <option>Demat account</option>
+                <option>Tax and ITR help</option>
+                <option>Credit card</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contact-message">Your question
+                <span class="hint">A sentence or two is enough.</span>
+              </label>
+              <textarea id="contact-message" name="message" rows="5" required></textarea>
+            </div>
+            <div class="consent">
+              <input id="contact-consent" name="consent" type="checkbox" value="yes" required>
+              <label for="contact-consent">I agree to be contacted about this enquiry and accept the <a href="privacy.html">privacy policy</a>.</label>
+            </div>
+            <button class="btn -block" type="submit">Send enquiry</button>
+            <p class="form-note">We use your details only to answer this enquiry. See the <a href="privacy.html">privacy policy</a>.</p>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand" data-site="business.name">[Your Company]</p>
+          <p class="small" data-site="business.descriptor">Loan against property advisors and credit partners</p>
+          <address class="small" data-site-address>
+            <span>[Building / floor]</span><br>
+            <span>[Street, area]</span><br>
+            <span>[City] — [PIN]</span>
+          </address>
+          <p class="small" data-site="business.hours">Mon–Sat, 10:00–19:00 IST</p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li><a href="loan.html">Loan against property</a></li>
+            <li><a href="credit-card.html">Credit card</a></li>
+            <li><a href="tax-itr.html">Tax and ITR help</a></li>
+            <li><a href="demat-account.html">Demat account</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy policy (draft)</a></li>
+            <li><a href="terms.html">Terms of use (draft)</a></li>
+          </ul>
+          <h3 style="margin-top:22px">Contact</h3>
+          <ul>
+            <li><a data-site-href="business.phone" href="tel:+919000000000"><span data-site="business.phone">+91 90000 00000</span></a></li>
+            <li><a data-site-href="business.email" href="mailto:hello@example.com"><span data-site="business.email">hello@example.com</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p>&copy; <span data-year>2026</span> <span data-site="business.name">[Your Company]</span>. All rights reserved.</p>
+        <p>We are a credit aggregator, not a lender. Loans are arranged through our distribution partner <span data-site="partner.name">Andromeda</span> and are provided by the lender, whose approval and terms apply.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
